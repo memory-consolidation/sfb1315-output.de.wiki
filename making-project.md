@@ -10,4 +10,6 @@ add layout/project/single.html
 - set multiauthors possiblities for project (may not be needed in latest academic):
 add layout/partials/page_author.html
 
+- see avatar.jpg: disable Gravatar  in Config/default/ params.toml
+
 - Run the automation_websiteelementscreation/createproject.r with right paths and good spreadsheets
